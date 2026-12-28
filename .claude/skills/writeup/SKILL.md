@@ -25,6 +25,9 @@ offer to use it.
 
 ## 2. Gather what is already known
 
+`writeups/` is ignored by git, so search tools may skip it. List the folder
+directly with `ls` to see what's there.
+
 - Look in `writeups/` for an unfinished draft of the same write-up. If there is
   one, offer to continue it.
 - Read any other write-ups there for the same project. For a retrospective, take the
@@ -64,3 +67,19 @@ Never overwrite a different write-up; add a number to the filename instead.
 
 Then tell the user where it is, list any remaining TODOs, and ask what to change.
 Don't commit, or send it anywhere, unless asked.
+
+## 6. Improve the template
+
+Once the user is happy with the write-up, consider what this session showed about
+the template: questions that were skipped, confusing or repetitive, useful things
+the user raised that no question covered, or sections they added, cut or reordered.
+
+- If something would help future write-ups, suggest up to three specific changes and
+  the reason for each. If nothing stood out, say nothing.
+- Edit the template only after the user agrees. If an insight applies to other
+  templates or to this skill, suggest updating those too.
+- Templates are committed and write-ups are not. Keep project names, people and other
+  details from a write-up out of the templates.
+- Prefer rewording or removing a question to adding one, so interviews stay short.
+
+If the user mentions a template idea at any other point, handle it the same way.
